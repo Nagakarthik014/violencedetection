@@ -1,0 +1,36 @@
+{
+    "email": {
+        "enabled": true,
+        "smtp_server": "smtp.gmail.com",
+        "smtp_port": 587,
+        "sender_email": "yg311347@gmail.com",
+        "sender_password": "xfllskjgstilkadq",
+        "recipients": [
+            "yeddulaganesh47@gmail.com"
+        ]
+    },
+    "sms": {
+        "enabled": true,
+        "service": "twilio",
+        "account_sid": "AC30b28434e8f8098ec86e43587d375dd6",
+        "auth_token": "52668152237035b2ad90433e6d281f44",
+        "from_number": "+1234567890",
+        "recipients": [
+            "7989969060"
+        ]
+    },
+    "violence_keywords": [
+        "fight",
+        "violence",
+        "fire",
+        "crash",
+        "attack",
+        "aggression",
+        "street violence",
+        "violence in office",
+        "car crash",
+        "fire on street"
+    ],
+    "cooldown_minutes": 5,
+    "include_image": true
+}

@@ -1,0 +1,35 @@
+model-settings:
+  prediction-threshold: 0.15
+  model-name: 'RN50'
+  device: 'cpu'
+
+label-settings:
+  labels:
+    - 'people walking on a street'
+    - 'buildings'
+    - 'fire'
+    - 'fight on a street'
+    - 'fire on a street'
+    - 'street violence'
+    - 'road'
+    - 'car crash'
+    - 'cars on a road'
+    - 'car parking area'
+    - 'cars'
+    - 'office environment'
+    - 'office corridor'
+    - 'violence in office'
+    - 'fire in office'
+    - 'people talking'
+    - 'people walking in office'
+    - 'person walking in office'
+    - 'group of people'
+
+  default-label: 'Unknown'
+
+video:
+  img_size: 224
+  sequence_length: 16
+
+threshold:
+  violence: 0.6
